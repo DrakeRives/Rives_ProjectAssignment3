@@ -1,0 +1,65 @@
+Table of mean annual total nitrogen and total phosphorus trends at the Mississippi Department of Environmental Quality Network sites: 2008 to 2018															
+															
+Key to column headings:															
+#SITE_WQ_ID=Unique identifier (USGS 8-digit ID or MDEQ 6-digit) indicating location where water-quality samples are collected. (Note that opening this file in EXCEL may cause leading zeros to be dropped from this field unless imported into an open worksheet and changing columns A to text).															
+#LOCALE_NAME: Geographic place where water-quality samples are collected.  															
+#CONSTITUENT: A character abbreviation indicative of the water-quality constituent being reported. Values include TN: total nitrogen as N; TP: total phosphorus as P															
+#FNS trend_kg_per_year: Trend, as load, in kilograms per year * 10^6, using the method of stationary flow normalization (FNS); nd, no data															
+#Lower 90% CI: Lower bound of 90% confidence interval for the FNS load, in kilograms per year; nd, no data															
+#Upper 90% CI: Upper bound of 90% confidence interval for the FNS load, in kilograms per year; nd, no data															
+#FNS trend_kg_per_sqkm: Trend, as yield, in kilograms per square kilometer, using the method of stationary flow normalization; nd, no data															
+#FNS trend direction: direction of trend using the method of stationary flow normalization; nd, no data															
+#Likelihood of trend direction: Likelihood that the sign on the trend direction is correct based on bootstrap procedure; nd, no data															
+#Likelihood level: Symbol indicating likelihood that trend direction is correct; nd, no data															
+#FNS annual yield_2008_kg_per_sqkm: Annual yield in 2008 in kilograms per square kilometer, using the method of stationary flow normalization (FNS); nd, no data															
+#FNS annual yield_2018_kg_per_sqkm: Annual yield in 2018 in kilograms per square kilometer, using the method of stationary flow normalization (FNS); nd, no data															
+															
+Note: The Mississippi Department of Environmental Quality has 22 sites in the ambient water-quality network. Two of these sites (07288650-Bogue Phalia and 07288955-Yazoo River are operated by the USGS within the NAWQA program. These sites are not included in this data release. The data and analyses for the two sites can be found at:  https://www.sciencebase.gov/catalog/item/5ebeffb082ce476925e66510															
+References Cited:															
+Hirsch, R.M., Stacey A. Archfield, Laura A. De Cicco, 2015. A bootstrap method for estimating uncertainty of water quality trends: Environmental Modelling and Software 73, 148-166: http://dx.doi.org/10.1016/j.envsoft.2015.07.017.).															
+
+SITE_WQ_ID	LOCALE_NAME	CONSTITUENT	FNS trend_kg_per_year	Lower 90% CI	Upper 90% CI	FNS trend_kg_per_sqkm	FNS trend direction	Likelihood of trend direction	Likelihood level	FNS annual yield_2008_kg_per_sqkm	FNS annual yield_2018_kg_per_sqkm
+02436500	TOWN CREEK	TN	0.2878	-0.025	0.6755	179	up	0.94	very likely	430	610
+02436500	TOWN CREEK	TP	0.0337	0.0089	0.0837	21	up	0.98	highly likely	71	92
+02439400	BUTTAHATCHEE RIVER	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+02439400	BUTTAHATCHEE RIVER	TP	0.0449	0.0261	0.0737	22	up	0.98	highly likely	26	47
+02443000	LUXAPALLILA CREEK	TN	0.154	0.0197	0.2586	193	up	0.97	highly likely	190	383
+02443000	LUXAPALLILA CREEK	TP	0.0136	0.0064	0.0197	17	up	0.98	highly likely	20	37
+02476600	OKATIBBEE CREEK	TN	-0.303	-0.402	-0.083	-342	down	0.98	highly likely	643	301
+02476600	OKATIBBEE CREEK	TP	-0.008	-0.0243	0.0223	-9	uncertain	0.66	uncertain	56	47
+02477000	CHICKASAWHAY RIVER	TN	-0.5897	-1.0526	-0.1803	-248	down	0.98	highly likely	508	261
+02477000	CHICKASAWHAY RIVER	TP	0.0116	-0.0179	0.0485	5	up	0.77	likely	35	40
+02478500	CHICKASAWHAY RIVER	TN	-0.5325	-1.568	0.637	-76	down	0.8	likely	340	263
+02478500	CHICKASAWHAY RIVER	TP	nd	nd	nd	nd	nd	nd	nd	nd	nd
+02479300	RED CREEK	TN	-0.1146	-0.3104	0.0511	-100	down	0.87	likely	229	266
+02479300	RED CREEK	TP	0.0092	-0.0096	0.0414	8	up	0.77	likely	26	34
+02479560	ESCATAWPA RIVER	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+02479560	ESCATAWPA RIVER	TP	0.0388	0.0204	0.0621	27	up	0.98	highly likely	16	42
+02482000	PEARL RIVER	TN	-0.0953	-0.477	0.274	-41	down	0.69	likely	353	312
+02482000	PEARL RIVER	TP	0.0212	0.005	0.0419	9	up	0.96	highly likely	31	40
+02487500	STRONG RIVER	TN	0.0288	-0.1432	0.1416	26	uncertain	0.59	uncertain	589	615
+02487500	STRONG RIVER	TP	nd	nd	nd	nd	nd	nd	nd	nd	nd
+02486500	PEARL RIVER	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+02486500	PEARL RIVER	TP	-0.117	-0.3271	0.0748	-13	down	0.82	likely	71	57
+02490900	BOGUE CHITTO	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+02490900	BOGUE CHITTO	TP	nd	nd	nd	nd	nd	nd	nd	nd	nd
+03592100	BEAR CREEK	TN	0.2194	0.0832	0.3473	258	up	0.98	highly likely	533	790
+03592100	BEAR CREEK	TP	0.0224	0.009	0.0389	26	up	0.98	highly likely	35	62
+07268000	LITTLE TALLAHATCHIE RIVER	TN	0.2966	0.0403	0.4868	218	up	0.98	highly likely	318	536
+07268000	LITTLE TALLAHATCHIE RIVER	TP	0.0282	-0.0173	0.0603	21	up	0.9	very likely	44	65
+07287120	YAZOO RIVER	TN	2.444	-2.74	6.02	123	up	0.82	likely	422	546
+07287120	YAZOO RIVER	TP	0.2349	-0.7532	1.37	12	up	0.77	likely	113	125
+07288500	BIG SUNFLOWER RIVER	TN	0.2861	-0.333	0.806	144	uncertain	0.59	uncertain	931	"1,072"
+07288500	BIG SUNFLOWER RIVER	TP	-0.0527	-0.1895	0.0237	-27	down	0.77	likely	231	205
+07288650	BOGUE PHALIA	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+07288650	BOGUE PHALIA	TP	nd	nd	nd	nd	nd	nd	nd	nd	nd
+07288955	YAZOO RIVER	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+07288955	YAZOO RIVER	TP	nd	nd	nd	nd	nd	nd	nd	nd	nd
+07290000	BIG BLACK RIVER	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+07290000	BIG BLACK RIVER	TP	0.2132	-0.4552	0.8708	29	up	0.74	likely	120	149
+07290650	BAYOU PIERRE	TN	0.1348	-0.2641	1.0523	81	uncertain	0.63	uncertain	574	653
+07290650	BAYOU PIERRE	TP	nd	nd	nd	nd	nd	nd	nd	nd	nd
+07375280	TANGIPAHOA RIVER	TN	nd	nd	nd	nd	nd	nd	nd	nd	nd
+07375280	TANGIPAHOA RIVER	TP	nd	nd	nd	nd	nd	nd	nd	nd	nd
+111B59	TUXACHANIE CREEK	TN	-0.0241	-0.0569	0.0108	-103	down	0.89	likely	378	275
+111B59	TUXACHANIE CREEK	TP	0.0054	-0.0001	-0.001	23	down	0.95	very likely	18	41
